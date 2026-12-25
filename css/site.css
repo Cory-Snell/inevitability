@@ -382,3 +382,35 @@ h1 {
 }
 
 .edition .actions { justify-content: center; }
+
+.featured {
+  margin: 0 0 1.2rem;
+  padding: 1.2rem 1.4rem 0.4rem;
+  border: 1px solid rgba(184, 137, 58, 0.45);
+  background: rgba(184, 137, 58, 0.05);
+}
+
+.featured .num {
+  margin: 0;
+  text-align: center;
+  color: var(--gold);
+}
+
+.featured .book {
+  border-top: 0;
+  border-bottom: 0;
+}
+
+.featured h2 {
+  margin: 0 0 0.4rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(1.8rem, 4.2vw, 2.3rem);
+  line-height: 1.08;
+  color: var(--paper);
+}
+
+.featured h2 em {
+  font-style: italic;
+  color: var(--gold);
+}

@@ -464,3 +464,26 @@ h1 {
   color: var(--gold);
   border-bottom-color: var(--gold);
 }
+
+.cover-native {
+  cursor: default;
+}
+
+.cover-native:hover,
+.cover-native:focus-visible {
+  transform: none;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.06),
+    0 14px 36px rgba(0, 0, 0, 0.48);
+}
+
+.cover-native img {
+  aspect-ratio: 5 / 8;
+  object-fit: contain;
+  background: #f2eee3;
+}
+
+.review-status {
+  margin-top: -0.45rem;
+  color: var(--gold);
+}

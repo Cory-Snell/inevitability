@@ -414,3 +414,53 @@ h1 {
   font-style: italic;
   color: var(--gold);
 }
+
+.formats {
+  margin: -0.35rem 0 1.05rem;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.featured + .featured { margin-top: 1.2rem; }
+
+.catalogs {
+  margin-top: 2.6rem;
+  text-align: center;
+}
+
+.catalogs h2 {
+  margin: 0 0 0.7rem;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.catalogs-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem 1.35rem;
+}
+
+.catalogs-list a {
+  color: #c9c2b4;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(201, 194, 180, 0.35);
+}
+
+.catalogs-list a:hover,
+.catalogs-list a:focus-visible {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
